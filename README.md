@@ -1,6 +1,11 @@
 # RISC-V CPU
 
-Zhou Fan (范舟)
+## My Contributions
+- Forked this repository and currently working on enhancements.
+- Planning to add performance monitoring features and verification improvements.
+Maintained by: Amrit Singh Gill
+
+
 
 This project is a RISC-V CPU with 5-stage pipeline implemented in Verilog HDL, which is a course project of Computer Architecture, ACM Class @ SJTU.
 
